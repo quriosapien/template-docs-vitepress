@@ -28,7 +28,7 @@
     "prepare": "lefthook install"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "lefthook": "^2.3.3",
     "vitepress": "^2.0.0-alpha.21"
   },
